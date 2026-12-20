@@ -1,0 +1,23 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+android {
+    namespace 'in.ridefade.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'in.ridefade.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 6
+        versionName '0.6.0'
+    }
+    testOptions { unitTests.includeAndroidResources = true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}
