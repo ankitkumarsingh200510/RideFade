@@ -87,4 +87,4 @@ java -cp build/checks in.ridefade.app.PolicyCheck
 java -cp build/checks in.ridefade.app.MusicCheck
 ```
 
-The supplied APK was built directly with Android build tools (AAPT2, javac, D8, zipalign, apksigner), using these app sources and a separate test key. The Gradle wrapper is included for development. The Gradle path was not run. Tests include simulated audio and an Android 15 Robolectric UI run. Physical Realme and intercom verification is still needed. See RELEASE.md before distributing.
+The supplied APK was built directly with Android build tools (AAPT2, javac, D8, zipalign, apksigner), using these app sources and a separate test key. The Gradle wrapper is included for development. The Gradle path was not used for that supplied APK. A later Windows Gradle debug build succeeded with JDK 17 and SDK 35, and :app:testDebugUnitTest passed 11 tests. The API 37 emulator's parked tune simulation completed; real GPS, Bluetooth and media behavior remain unverified.  Tests include simulated audio and an Android 15 Robolectric UI run. Physical Realme and intercom verification is still needed. See RELEASE.md before distributing.
